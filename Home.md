@@ -3,7 +3,7 @@ Railroad diagram:
 Supported mappings:
 
 
-# Currently supported mappings:
+# Currently supported mappings and status:
 
 | Archetype                                                                        | CKM           | status     |
 |----------------------------------------------------------------------------------|---------------|------------|
