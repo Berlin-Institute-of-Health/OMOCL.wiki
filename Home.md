@@ -13,9 +13,9 @@ Supported mappings:
 | [Body weight v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2960)             | international |  $$\color{green}{published}$$  |
 | [Body_mass_index_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2893)         | international |  $$\color{green}{published}$$  |
 | [Clinical frailty scale v1](https://ckm.openehr.org/ckm/archetypes/1013.1.4691)  | international |  $$\color{green}{published}$$  |
-| [Death_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.5605)           | international | $\color{white}{revision}$$    |
+| [Death_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.5605)           | international | $$\color{white}{revision}$$    |
 | [Device_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.17)                    | international |  $$\color{green}{published}$$  |
-| [Device_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.2381)          | international | $\color{white}{revision}$$    |
+| [Device_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.2381)          | international | $$\color{white}{revision}$$    |
 | [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                  | international |  $$\color{green}{published}$$ |
 | [Laboratory_test_analyte_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2881) | international |  $$\color{green}{published}$$  |
 | [Laboratory test result_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2191)  | international |  $$\color{green}{published}$$  |
