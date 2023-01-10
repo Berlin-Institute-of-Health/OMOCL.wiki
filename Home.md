@@ -1,6 +1,4 @@
-Railroad diagram:
-
-Supported mappings:
+# Railroad diagram:
 
 
 # Currently supported mappings and status:
