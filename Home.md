@@ -5,7 +5,7 @@ Supported mappings:
 
 # Currently supported mappings and status:
 
-| Archetype                                                                        | CKM           | status     |
+| Archetype                                                                        | CKM           | archetype status     |
 |----------------------------------------------------------------------------------|---------------|------------|
 | [Body height v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3210)             | international | $$\color{green}{published}$$  |
 | [Blood pressure v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3574)          | international |  $$\color{green}{published}$$  |
