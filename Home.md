@@ -30,5 +30,5 @@ Supported mappings:
 | [Respiration v2](https://ckm.openehr.org/ckm/archetypes/1013.1.4218)             | international |  $$\color{green}{published}$$  |
 | [Specimen_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.331)                 | international |  $$\color{green}{published}$$  |
 | [Tobacco_smoking_summary_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2466) | international |  $$\color{white}{revision}$$   |
-| [Medication order v2](https://ckm.highmed.org/ckm/archetypes/1246.145.1048)      | highmed       |  $$\color{green}{published}$$  |
-| [Pulse v2](https://ckm.highmed.org/ckm/templates/1246.169.1037)                  | highmed       |  $$\color{green}{published}$$  |
+| [person_data.v0](https://ckm.highmed.org/ckm/archetypes/1246.145.1223)           | highmed       |  $$\color{draft}{white}$$  |
+
