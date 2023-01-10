@@ -16,7 +16,7 @@ Supported mappings:
 | [Death_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.5605)           | international | $$\color{blue}{review}$$    |
 | [Device_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.17)                    | international |  $$\color{green}{published}$$  |
 | [Device_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.2381)          | international | $$\color{white}{revision}$$    |
-| [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                  | international |  $$\color{green}{published}$$ |
+| [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                  | international |  $$\color{red}{deprecated}$$ |
 | [Laboratory_test_analyte_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2881) | international |  $$\color{green}{published}$$  |
 | [Laboratory test result_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2191)  | international |  $$\color{green}{published}$$  |
 | [Medication v1](https://ckm.openehr.org/ckm/archetypes/1013.1.123)               | international |  $$\color{green}{published}$$  |
